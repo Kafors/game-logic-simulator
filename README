@@ -1,0 +1,53 @@
+#  Game Logic Simulator
+
+Практична робота №2  
+Дисципліна: Основи програмування мовою JavaScript  
+Варіант 4 – Game Logic Simulator  
+
+##  Опис
+
+У проєкті реалізовано логіку різних ігрових механік з використанням умовних операторів (if/else, switch, тернарний оператор).
+
+Реалізовані задачі:
+
+1. Rock Paper Scissors
+2. Tic-Tac-Toe Winner Detector
+3. Poker Hand Classifier
+4. Dice Roll Simulator
+5. Chess Move Validator
+
+## ⚙ Використані технології
+
+- JavaScript (ES6+)
+- Node.js
+- JSDoc
+- Ручне unit-тестування через tests.js
+
+
+##  Опис реалізованих алгоритмів
+
+### 1. Rock Paper Scissors
+Визначає переможця за допомогою обєкта правил.
+Складність: O(1)
+
+### 2. Tic-Tac-Toe Winner
+Перевіряє всі виграшні комбінації (рядки, стовпці, діагоналі).
+Складність: O(1)
+
+### 3. Poker Hand Classifier
+Класифікує комбінації покеру (Royal Flush, Full House, Pair тощо).
+Складність: O(1)
+
+### 4. Dice Roll Simulator
+Генерує випадкові значення кубиків формату NdM.
+Складність: O(N)
+
+### 5. Chess Move Validator
+Перевіряє коректність ходу фігури за правилами руху.
+Складність: O(1)
+
+
+## 🧪 Тестування
+
+Для тестування створено окремий файл:
+tests.js
